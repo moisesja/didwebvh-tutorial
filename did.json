@@ -1,0 +1,9 @@
+{
+    "@context": [
+        "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:web:moisesja.github.io:didwebvh-tutorial",
+    "alsoKnownAs": [
+        "did:webvh:QmeiVK3rKgk72fDGTyeDSg5SCZEamcWyNsC3ok9S9WARzD:moisesja.github.io:didwebvh-tutorial"
+    ]
+}
